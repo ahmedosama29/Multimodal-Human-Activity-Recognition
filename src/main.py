@@ -18,7 +18,7 @@ OUTPUT_DIRECTORY = "data/csv"
 
 def process_videos(directory):
 
-```
+
 pose_model = initialize_pose_model()
 
 for file_name in os.listdir(directory):
@@ -72,7 +72,7 @@ for file_name in os.listdir(directory):
         print(f"Saved: {output_file}")
 
 cv2.destroyAllWindows()
-```
+
 
 if **name** == "**main**":
 process_videos(INPUT_DIRECTORY)
