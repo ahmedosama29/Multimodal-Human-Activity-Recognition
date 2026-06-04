@@ -62,20 +62,22 @@ Separate models are trained for wearable and visual modalities and combined duri
 
 ---
 
-## Dataset
+## Datasets
 
-This project uses the **MSA-MURD (MSA Multimodal Upper-body Rehabilitation Dataset)**, a multimodal rehabilitation dataset collected and developed as part of our graduation project research.
+This project primarily uses the **MSA-MURD (MSA Multimodal Upper-body Rehabilitation Dataset)**, a multimodal rehabilitation dataset collected and developed as part of our graduation project research.
 
 The dataset was created in collaboration with a physiotherapy expert to ensure realistic rehabilitation exercise execution and clinically relevant movement patterns.
 
-The dataset includes:
+### MSA-MURD Dataset Includes
 
 * Wearable sensor data
-* Vision-based exercise recordings
-* Human pose landmarks
+* Vision-based rehabilitation exercise recordings
+* Human pose landmarks extracted using MediaPipe
 * Multiple rehabilitation exercise classes
 
-Data preprocessing involved:
+### Data Preprocessing
+
+The preprocessing pipeline included:
 
 * Signal normalization
 * Feature extraction
@@ -91,6 +93,21 @@ The dataset was designed to support research in:
 * Intelligent healthcare systems
 
 ---
+
+## Additional Benchmark Datasets
+
+To evaluate model robustness and generalization performance, experiments were also conducted using publicly available Human Activity Recognition datasets.
+
+### UI-PRMD Dataset
+
+The UI-PRMD dataset was used for rehabilitation movement analysis and evaluation of exercise recognition performance in physiotherapy-related scenarios.
+
+### UCI-HAR Dataset
+
+The UCI-HAR dataset was used as a benchmark Human Activity Recognition dataset for evaluating model performance and comparing multimodal learning approaches.
+
+These additional experiments helped validate the effectiveness of the proposed multimodal fusion framework across different activity recognition environments.
+
 
 ## Results
 
